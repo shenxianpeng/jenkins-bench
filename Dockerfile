@@ -23,7 +23,7 @@ RUN CGO_ENABLED=0 go build -trimpath \
       -X github.com/keelinfra/jenkins-bench/internal/cli.Date=${DATE}" \
     -o /out/jenkins-bench ./cmd/jenkins-bench
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 # Certificates are the only runtime dependency: jenkins-bench talks HTTPS to
 # a Jenkins controller and nothing else.
